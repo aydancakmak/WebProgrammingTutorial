@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COOKİE</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: rgb(99, 0, 25); 
+        }
+        h1 {
+            color: #ffffff; 
+        }
+        .btn-custom {
+            background-color: #f21c04; 
+            color: white; 
+            border: none; 
+            border-radius: 25px; 
+            padding: 10px 20px; 
+            font-size: 16px; 
+            transition: background-colors; 
+        }
+        .btn-custom:hover {
+            background-color: #c0392b; 
+        }
+        .image-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .image-gallery img {
+            max-height: 400px; 
+            object-fit: cover; 
+            margin: 10px; 
+            width: 400px; 
+            display: none; 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center my-4">COOKİE</h1>
+        <div class="image-gallery">
+            <img src="/odevler/odev-1/1.jpg" alt="Resim 1">
+            <img src="/odevler/odev-1/2.jpg" alt="Resim 2">
+            <img src="/odevler/odev-1/3.jpg" alt="Resim 3">
+            <img src="/odevler/odev-1/4.jpg" alt="Resim 4">
+            <img src="/odevler/odev-1/5.jpg" alt="Resim 5">
+        </div>
+        <div class="text-center my-4">
+            <button id="showImageButton" class="btn btn-custom">Next Cookie</button>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            let currentIndex = 0;
+            const images = $('.image-gallery img');
+
+            // İlk resmi göster
+            $(images[currentIndex]).show();
+
+            $('#showImageButton').click(function() {
+                // Mevcut resmi gizle
+                $(images[currentIndex]).hide();
+                
+                // İndeksi artır
+                currentIndex++;
+
+                // Eğer son resme ulaşıldıysa, indeksi sıfırla
+                if (currentIndex >= images.length) {
+                    currentIndex = 0;
+                }
+
+                // Yeni resmi göster
+                $(images[currentIndex]).show();
+            });
+        });
+    </script>
+</body>
+</html>

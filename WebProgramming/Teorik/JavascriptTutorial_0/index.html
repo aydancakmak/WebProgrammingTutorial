@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script type="text/javascript">
+        //alert('önce ben çalıştım'); 
+
+        //değişken tanımlama
+        var sayi=5;
+        console.log('mesaj');
+        console.log(`Sayi değişkeni ${sayi} değeri de ve ${typeof(sayi)} tipindedir.`);
+        // console.log(typeof(sayi) + ':' + sayi);
+        sayi="5";
+        console.log(`Sayi değişkeni ${sayi} değeri de ve ${typeof(sayi)} tipindedir.`);
+        // console.log((typeof(sayi)) + ':' + sayi);
+        sayi=true;
+        console.log(`Sayi değişkeni ${sayi} değeri de ve ${typeof(sayi)} tipindedir.`);
+        // console.log((typeof(sayi)) + ':' + sayi);
+
+
+        console.log(document.getElementById("content"));
+        alert('suan body oluşmadı');
+        var x=document.getElementById("content").innerText;
+        console.log(x);
+
+        console.log("test");
+
+
+    </script> -->
+</head>
+
+<body>
+    <input type="button" value="Click Me!" onclick="alert('Hello World');" />
+    <div id="content">lorem ipsum <span style="color: red;">dolor</span>sit amet</div>
+    
+    <script type="text/javascript">
+        console.log(document.getElementById("content"));
+        //alert('body oluştu');
+
+        var contentText=document.getElementById("content").innerText;
+        console.log(contentText);
+
+        
+        var contentInnerHtml=document.getElementById("content").innerHTML;
+        console.log(contentInnerHtml);
+        
+    </script>
+
+
+</body>
+
+</html>

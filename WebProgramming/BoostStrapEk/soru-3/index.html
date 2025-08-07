@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     <!-- // Isim için validation yazınız boş durmunu kontrol ediniz. -->
+    
+    <form onsubmit="return ValidateForm()">
+        <input type="text" id="isim" placeholder="adınızı girin">
+        <button type="submit">gönder</button>
+    </form>
+
+    <script>
+        function ValidateForm()
+        {
+            let isim= document.getElementById("isim").value;
+            if(isim=="")
+            {
+                alert("isim boş olmaz")
+                return false;
+            }
+            return true;
+        }
+    </script>
+
+
+</body>
+</html>

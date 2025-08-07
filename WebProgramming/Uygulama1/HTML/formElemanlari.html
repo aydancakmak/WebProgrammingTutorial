@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <form>
+        <fieldset style="width: 30%;">
+            <legend>FORM</legend>
+
+            <table>
+                <tr>
+                    <td> <label for="txtKad">kullanıcı adı</label> </td>
+                    <td> <input id="txtKad" type="text"> </td>
+                </tr>
+                <tr>
+                    <td><label for="txtSifre">şifre:</label></td>
+                    <td><input id="txtSifre" type="password"></td>
+                </tr>
+                <tr>
+                    <td><label for="şifreTekrari">şifre tekrarı:</label></td>
+                    <td><input id="şifreTekrari" type="password"></td>
+                </tr>
+                <tr>
+                    <td><label for="chcHatirla">hatırla: </label></td>
+                    <td><input id="chcHatirla" type="checkbox"></td>
+                </tr>
+                <tr>
+                    <td><label>durum:</label></td>
+                </tr>
+                <tr>
+                    <td colspan="2"> <input name="rdDurum" type="radio" id="rdBurslu">
+                    <label for="rdUcretli">ücretli</label> 
+                    </td>
+                    
+                </tr>
+                    <td colspan="2"> <input name="rdDurum" type="radio" id="rdUcretli">
+                    <label for="rdBurslu">burslu</label> 
+                    </td>
+                <tr>
+                    
+                </tr>
+                <tr>
+                    <td><label>seçim yapınız</label></td>
+                    <td>
+                        <select>
+                            <option value="devlet">devlet</option>
+                            <option value="vakif">vakıf</option>
+                            <option value="seçiniz" selected> seçiniz </option>
+                        </select>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>adres</td>
+                    <td><textarea placeholder="adresi girin" rows="15" cols="35">  </textarea> </td>
+                </tr>
+
+            </table>
+
+        </fieldset>
+
+    </form>
+
+</body>
+
+</html>
